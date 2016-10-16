@@ -1,0 +1,30 @@
+**Project description:**
+
+Create a system for language school lectures management. Each lecture can take place in a given day and time, and is related to some course. The course is defined by its (unique) name, language and proficiency level. However, each lecture will be independent. That means that each lecture can have different topic, it can be given by different lecturer and arbitrary number of students can enroll in it. Each lecturer will have name, surname, and record of taught languages. In addition, the lecturer will have indication that he/she is a native speaker.
+
+Class diagram with entities:
+![](https://github.com/SedaQ/language-school/blob/master/wiki/ClassDiagramEntity.png)
+
+**Otázky:**
+* Jak správně loggovat v Parent module projektu
+* 4 Entity.. (Může být 5? či víc)
+* Nezávislost Lecture (nezávislost od kurzu? nebo může mít student zapsaný kurz a podle toho dostane lekce)
+
+
+
+**Dělba práce:**
+
+**Milestone 1:**
+* Pavel - create entity Course + DAO + DAOImpl-> tests -
+* Lukáš - entity Lecturer + DAO + DAOImpl/ Language -> tests - 
+* Matúš - entity Student + DAO + DAOImpl -> tests -
+* Marek - entity Lecture + DAO + DAOImpl -> tests -
+
+
+**do 23.10.** -> vytvoření všech entit a DAO interfaces a DAO implementací interface
+
+23.10. - 19:00 (může být přizpůsobeno) call na skype, check implementace a merge na master branch, Dodělat Use Case diagram
+
+**23.10. - 29.10.** -> vytvoření všech testů (mvn clean install musí fungovat)
+
+29.10. - 19:00 (může být přizpůsobeno) -> check všech testů úpravy musí být do 30.10. - 16:00 (mvn clean install musí fungovat)
