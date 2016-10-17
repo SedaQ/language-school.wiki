@@ -2,7 +2,8 @@
 
 Create a system for language school lectures management. Each lecture can take place in a given day and time, and is related to some course. The course is defined by its (unique) name, language and proficiency level. However, each lecture will be independent. That means that each lecture can have different topic, it can be given by different lecturer and arbitrary number of students can enroll in it. Each lecturer will have name, surname, and record of taught languages. In addition, the lecturer will have indication that he/she is a native speaker.
 
-Class diagram with entities:
+**Class diagram with entities:**
+
 Attribute id has only getter (because it's autoincremented in DB), but all other attributes has setters and getters. To avoid complexity it's not shown in our class diagram, but consider like it is.
 ![](https://github.com/SedaQ/language-school/blob/master/wiki/ClassDiagramEntity.png)
 
