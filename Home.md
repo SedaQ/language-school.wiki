@@ -7,13 +7,6 @@ Create a system for language school lectures management. Each lecture can take p
 Attribute id has only getter, but all other attributes has setters and getters. To avoid complexity it's not shown in our class diagram, but consider like it is.
 ![](https://github.com/SedaQ/language-school/blob/master/wiki/ClassDiagramEntity.png)
 
-**Otázky:**
-* Jak správně loggovat v Parent module projektu
-* 4 Entity.. (Může být 5? či víc)
-* Nezávislost Lecture (nezávislost od kurzu? nebo může mít student zapsaný kurz a podle toho dostane lekce)
-
-
-
 **Dělba práce:**
 
 **Milestone 1:**
@@ -30,3 +23,9 @@ Attribute id has only getter, but all other attributes has setters and getters. 
 **23.10. - 29.10.** -> vytvoření všech testů (mvn clean install musí fungovat)
 
 29.10. - 19:00 (může být přizpůsobeno) -> check všech testů úpravy musí být do 30.10. - 16:00 (mvn clean install musí fungovat)
+
+**Otázky:**
+* Jak správně loggovat v Parent module projektu
+* 4 Entity.. (Může být 5? či víc)
+* Nezávislost Lecture (nezávislost od kurzu? nebo může mít student zapsaný kurz a podle toho dostane lekce)
+
