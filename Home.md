@@ -17,7 +17,7 @@ Attribute id has only getter, but all other attributes has setters and getters. 
 **Dělba práce:**
 
 **Milestone 1:**
-* Pavel - create entity Course + DAO + DAOImpl-> tests - Lecturer & Language (all CRUD methods)
+* Pavel - create entity Course + DAO + DAOImpl-> tests - Lecturer & Language (all CRUD methods must be covered by testing)
 * Lukáš - create entity Lecturer & Language + DAO + DAOImpl -> tests - Course 
 * Matúš - create entity Student + DAO + DAOImpl -> tests - Lecture
 * Marek - create entity Lecture + DAO + DAOImpl -> tests - Student
