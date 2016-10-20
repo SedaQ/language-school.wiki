@@ -4,7 +4,7 @@ Create a system for language school lectures management. Each lecture can take p
 
 **Class diagram with entities:**
 
-Attribute id has only getter (because it's autoincremented in DB), but all other attributes has setters and getters. To avoid complexity it's not shown in our class diagram, but consider like it is.
+Attribute id has only getter, but all other attributes has setters and getters. To avoid complexity it's not shown in our class diagram, but consider like it is.
 ![](https://github.com/SedaQ/language-school/blob/master/wiki/ClassDiagramEntity.png)
 
 **Otázky:**
@@ -17,10 +17,10 @@ Attribute id has only getter (because it's autoincremented in DB), but all other
 **Dělba práce:**
 
 **Milestone 1:**
-* Pavel - create entity Course + DAO + DAOImpl-> tests -
-* Lukáš - entity Lecturer + DAO + DAOImpl/ Language -> tests - 
-* Matúš - entity Student + DAO + DAOImpl -> tests -
-* Marek - entity Lecture + DAO + DAOImpl -> tests -
+* Pavel - create entity Course + DAO + DAOImpl-> tests - Lecturer & Language (all CRUD methods)
+* Lukáš - create entity Lecturer & Language + DAO + DAOImpl -> tests - Course 
+* Matúš - create entity Student + DAO + DAOImpl -> tests - Lecture
+* Marek - create entity Lecture + DAO + DAOImpl -> tests - Student
 
 
 **do 23.10.** -> vytvoření všech entit a DAO interfaces a DAO implementací interface
