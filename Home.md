@@ -29,6 +29,6 @@ Attribute id has only getter, but all other attributes has setters and getters. 
 * 4 Entity.. (Může být 5? či víc)
 * Nezávislost Lecture (nezávislost od kurzu? nebo může mít student zapsaný kurz a podle toho dostane lekce)
 
-**Poznámky**
-Entita "Lecturer" má field "record : List<Language>". Opravit na "languages: List<Language>".
+**Poznámky:**
+* Entita "Lecturer" má field "record : List<Language>". Opravit na "languages: List<Language>".
 
