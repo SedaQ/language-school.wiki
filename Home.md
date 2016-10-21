@@ -31,4 +31,5 @@ Attribute id has only getter, but all other attributes has setters and getters. 
 
 **Poznámky:**
 * Entita "Lecturer" má field "record : List\<Language\>". Opravit na "listOfLanguages: List\<Language\>".
+* Kolize mezi Course.ProficiencyLevel a Language.CefrLevel
 
