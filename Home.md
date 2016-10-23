@@ -7,6 +7,10 @@ Create a system for language school lectures management. Each lecture can take p
 Attribute id has only getter, but all other attributes has setters and getters. To avoid complexity it's not shown in our class diagram, but consider like it is.
 ![](https://github.com/SedaQ/language-school/blob/master/wiki/ClassDiagramEntity.png)
 
+
+**Use Case diagram**
+![](https://github.com/SedaQ/language-school/blob/master/wiki/JavaEE_UseCase.png)
+
 **Dělba práce:**
 
 **Milestone 1:**
