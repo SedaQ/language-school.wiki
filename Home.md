@@ -37,5 +37,10 @@ Attribute id has only getter, but all other attributes has setters and getters. 
 * Entita "Lecturer" má field "record : List\<Language\>". Opravit na "listOfLanguages: List\<Language\>".
 * Kolize mezi Course.ProficiencyLevel a Language.CefrLevel
 
-upravit cefrLevel a proficiencyLevel na enum misto Stringu a pridat do Studenta surname
+**upravit**
+
+Class diagram: cefrLevel a proficiencyLevel na enum misto Stringu a pridat do Studenta surname
+
+Use Case diagram: Rename Anonymous user to UnAuthenticated
+
 
