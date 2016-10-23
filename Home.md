@@ -18,7 +18,7 @@ Attribute id has only getter, but all other attributes has setters and getters. 
 * Lukáš - create entity Lecturer & Language + DAO + DAOImpl -> tests - CourseDao
 * Matúš - create entity Student + DAO + DAOImpl -> tests - LectureDao
 * Marek - create entity Lecture + DAO + DAOImpl -> tests - StudentDao
-
+* Testy pro jednotlivé entity si dělá každý sám svoje
 
 **do 23.10.** -> vytvoření všech entit a DAO interfaces a DAO implementací interface
 
