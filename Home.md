@@ -24,7 +24,7 @@ Attribute id has only getter, but all other attributes has setters and getters. 
 
 **Otázky k review prvního milestonu 30.10. - 19:00**
 * jaká je konvence při anotaci @Column - je vhodné i uvádět, i když nenastavuji žádné další parametry?
-* konvence pojmenovávání tabulek v databázi - měly by tabulky být lowercase ? a pak by se použil pro jednotlivé entity anotace @Table(name = "xyz")
+* konvence pojmenovávání tabulek v databázi - měly by tabulky být lowercase ? a pak by se použil pro jednotlivé entity anotace @Table(name = "xyz") [article about conventions] (http://www.vertabelo.com/blog/technical-articles/naming-conventions-in-database-modeling)
 
 
 **Otázky na cvičícího:**
