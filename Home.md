@@ -19,7 +19,7 @@ Attribute id has only getter, but all other attributes has setters and getters. 
 **Časový plán pro 1. milestone**
 * do 23.10. -> vytvoření všech entit a DAO interfaces a DAO implementací interface
 * 23.10. - 19:00 (může být přizpůsobeno) call na skype, check implementace a merge na master branch, Dodělat Use Case diagram
-* 23.10. - 30.10.** -> vytvoření všech testů (mvn clean install musí fungovat)
+* 23.10. - 30.10. -> vytvoření všech testů (mvn clean install musí fungovat)
 * 30.10. - 19:00 (může být přizpůsobeno) -> check všech testů úpravy musí být do 31.10. - 16:00 (mvn clean install musí fungovat)
 
 **Otázky k review prvního milestonu 30.10. - 19:00**
