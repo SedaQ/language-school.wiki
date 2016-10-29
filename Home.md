@@ -20,23 +20,16 @@ Attribute id has only getter, but all other attributes has setters and getters. 
 
 23.10. - 19:00 (může být přizpůsobeno) call na skype, check implementace a merge na master branch, Dodělat Use Case diagram
 
-**23.10. - 29.10.** -> vytvoření všech testů (mvn clean install musí fungovat)
+**23.10. - 30.10.** -> vytvoření všech testů (mvn clean install musí fungovat)
 
-29.10. - 19:00 (může být přizpůsobeno) -> check všech testů úpravy musí být do 30.10. - 16:00 (mvn clean install musí fungovat)
+30.10. - 19:00 (může být přizpůsobeno) -> check všech testů úpravy musí být do 31.10. - 16:00 (mvn clean install musí fungovat)
 
-**Otázky:**
+**Otázky k review prvního milestonu 30.10. - 19:00**
+* jaká je konvence při anotaci @Column - je vhodné i uvádět, i když nenastavuji žádné další parametry?
+* konvence pojmenovávání tabulek v databázi - měly by tabulky být lowercase ? a pak by se použil pro jednotlivé entity anotace @Table(name = "xyz")
+
+
+**Otázky na cvičícího:**
 * Jak správně loggovat v Parent module projektu
 * 4 Entity.. (Může být 5? či víc)
 * Nezávislost Lecture (nezávislost od kurzu? nebo může mít student zapsaný kurz a podle toho dostane lekce)
-
-**Poznámky:**
-* Entita "Lecturer" má field "record : List\<Language\>". Opravit na "listOfLanguages: List\<Language\>".
-* Kolize mezi Course.ProficiencyLevel a Language.CefrLevel
-
-**upravit**
-
-Class diagram: cefrLevel a proficiencyLevel na enum misto Stringu a pridat do Studenta surname
-
-Use Case diagram: Rename Anonymous user to UnAuthenticated
-
-
