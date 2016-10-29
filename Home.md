@@ -1,13 +1,13 @@
-*Class diagram with entities:*
+**Class diagram with entities:**
 
 Attribute id has only getter, but all other attributes has setters and getters. To avoid complexity it's not shown in our class diagram, but consider like it is.
 ![](https://github.com/SedaQ/language-school/blob/master/wiki/ClassDiagramEntity.png)
 
 
-*Use Case diagram*
+**Use Case diagram**
 ![](https://github.com/SedaQ/language-school/blob/master/wiki/JavaEE_UseCase.png)
 
-*Dělba práce:*
+**Dělba práce:**
 
 **Milestone 1:**
 * Pavel - create entity Course + DAO + DAOImpl-> tests - LecturerDao & LanguageDao (all CRUD methods must be covered by testing)
@@ -16,13 +16,11 @@ Attribute id has only getter, but all other attributes has setters and getters. 
 * Marek - create entity Lecture + DAO + DAOImpl -> tests - StudentDao
 * Testy pro jednotlivé entity si dělá každý sám svoje
 
-**do 23.10.** -> vytvoření všech entit a DAO interfaces a DAO implementací interface
-
-23.10. - 19:00 (může být přizpůsobeno) call na skype, check implementace a merge na master branch, Dodělat Use Case diagram
-
-**23.10. - 30.10.** -> vytvoření všech testů (mvn clean install musí fungovat)
-
-30.10. - 19:00 (může být přizpůsobeno) -> check všech testů úpravy musí být do 31.10. - 16:00 (mvn clean install musí fungovat)
+**Časový plán pro 1. milestone**
+* do 23.10. -> vytvoření všech entit a DAO interfaces a DAO implementací interface
+* 23.10. - 19:00 (může být přizpůsobeno) call na skype, check implementace a merge na master branch, Dodělat Use Case diagram
+* 23.10. - 30.10.** -> vytvoření všech testů (mvn clean install musí fungovat)
+* 30.10. - 19:00 (může být přizpůsobeno) -> check všech testů úpravy musí být do 31.10. - 16:00 (mvn clean install musí fungovat)
 
 **Otázky k review prvního milestonu 30.10. - 19:00**
 * jaká je konvence při anotaci @Column - je vhodné i uvádět, i když nenastavuji žádné další parametry?
