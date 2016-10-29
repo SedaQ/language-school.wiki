@@ -7,7 +7,7 @@ Attribute id has only getter, but all other attributes has setters and getters. 
 **Use Case diagram**
 ![](https://github.com/SedaQ/language-school/blob/master/wiki/JavaEE_UseCase.png)
 
-**Dělba práce:**
+**Dělba práce, časové harmonogramy, poznámky a otázky:**
 
 **Milestone 1:**
 * Pavel - create entity Course + DAO + DAOImpl-> tests - LecturerDao & LanguageDao (all CRUD methods must be covered by testing)
