@@ -1,7 +1,3 @@
-
-
-
-
 **Dělba práce, časové harmonogramy, poznámky a otázky:**
 
 **Milestone 1:**
@@ -16,6 +12,12 @@
 * 23.10. - 19:00 (může být přizpůsobeno) call na skype, check implementace a merge na master branch, Dodělat Use Case diagram
 * 23.10. - 30.10. -> vytvoření všech testů (mvn clean install musí fungovat)
 * 30.10. - 19:00 (může být přizpůsobeno) -> check všech testů úpravy musí být do 31.10. - 16:00 (mvn clean install musí fungovat)
+
+**Milestone 2:**
+* Každý udělá DTO, Service a Facade na svou entitu z persistence levelu.
+
+**Časový plán pro 2. milestone**
+* Do 12.11. každý udělá DTO, Service a Facade u své entity z persistence levelu (bez testů a bez složitější business logiky)
 
 **Otázky k review prvního milestonu 30.10. - 19:00**
 * jaká je konvence při anotaci @Column - je vhodné i uvádět, i když nenastavuji žádné další parametry?
