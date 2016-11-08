@@ -1,11 +1,6 @@
-**Class diagram with entities:**
-
-Attribute id has only getter, but all other attributes has setters and getters. To avoid complexity it's not shown in our class diagram, but consider like it is.
-![](https://github.com/SedaQ/language-school/blob/master/wiki/ClassDiagramEntity.png)
 
 
-**Use Case diagram**
-![](https://github.com/SedaQ/language-school/blob/master/wiki/JavaEE_UseCase.png)
+
 
 **Dělba práce, časové harmonogramy, poznámky a otázky:**
 
