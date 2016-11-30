@@ -20,6 +20,6 @@
 
 **Milestone 3:**
 * Lukáš + Pavel - REST API
-* Pavel - login page + login (must be secured and password musn't be saved in plain form in DB)
+* Pavel - login page + login (musí být zabezpečené a heslo nesmí být v DB uloženo v plain textu)
 * Matúš + Marek - Namyslet design stránky, rozvrhnout, kde bude menu, jak celá stránka bude fungovat etc.
 * Stránka bude Spring MVC využívající bootstrap
