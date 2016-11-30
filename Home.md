@@ -22,4 +22,4 @@
 * Lukáš + Pavel - REST API
 * Pavel - login page + login (must be secured and password musn't be saved in plain form in DB)
 * Matúš + Marek - Namyslet design stránky, rozvrhnout, kde bude menu, jak celá stránka bude fungovat etc.
-
+* Stránka bude Spring MVC využívající bootstrap
