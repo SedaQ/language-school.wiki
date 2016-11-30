@@ -17,3 +17,9 @@
 * Do 12.11. každý udělá DTO, Service a Facade u své entity z persistence levelu (bez testů a bez složitější business logiky)
 * 13.11. vytvoření složitější business logiky
 * do 20.11. vytvoření všech testů (Facade každý na své třídy a Service domluvou na fb)
+
+**Milestone 3:**
+* Lukáš + Pavel - REST API
+* Pavel - login page + login (must be secured and password musn't be saved in plain form in DB)
+* Matúš + Marek - Namyslet design stránky, rozvrhnout, kde bude menu, jak celá stránka bude fungovat etc.
+
